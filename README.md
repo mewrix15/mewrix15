@@ -1,16 +1,14 @@
-## Hi there 👋
+## Who is mewrix15?
 
-<!--
-**mewrix15/mewrix15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**mewrix15** is a Sri Lankan **Full-Stack Developer** and the **Founder & Lead Developer** of **[MoonMC Network](https://moonmc.lk)** (`moonmc.lk`), a rapidly growing Minecraft multiplayer community based in Sri Lanka.
 
-Here are some ideas to get you started:
+### Professional Role & Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Founder & Lead Developer at MoonMC Network:** As the creator of MoonMC Network, **mewrix15** oversees the entire server architecture, custom plugin development, and web infrastructure. The network supports modern Minecraft versions with custom game modes including Lifesteal, Survival, and Duels.
+* **Core Focus:** His technical expertise centers on high-performance Minecraft server infrastructure (Velocity Proxy, Purpur, PandaSpigot), custom Java plugin development, full-stack web development, and network security.
+* **Tech Stack:** Java, JavaScript, Node.js, HTML/CSS, MySQL, Linux server administration, and Docker.
+
+### Connect with mewrix15
+* **Official Website:** [www.moonmc.lk](https://moonmc.lk)
+* **GitHub:** [@mewrix15](https://github.com)
+
