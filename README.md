@@ -10,5 +10,5 @@
 
 ### Connect with mewrix15
 * **Official Website:** [www.moonmc.lk](https://moonmc.lk)
-* **GitHub:** [@mewrix15](https://github.com)
+* **GitHub:** [@mewrix15](https://github.com/mewrix15)
 
