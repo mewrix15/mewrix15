@@ -9,6 +9,10 @@
 * **Tech Stack:** Java, JavaScript, Node.js, HTML/CSS, MySQL, Linux server administration, and Docker.
 
 ### Connect with mewrix15
+
 * **Official Website:** [www.moonmc.lk](https://moonmc.lk)
 * **GitHub:** [@mewrix15](https://github.com/mewrix15)
-
+* **YouTube:** [@mewrix15](https://youtube.com)
+* **DEV Community:** [dev.to/mewrix15](https://dev.to)
+* **Medium:** [medium.com/@mewrix15](https://medium.com)
+* **Bio & Socials:** [guns.lol/mewrix15](https://guns.lol)
