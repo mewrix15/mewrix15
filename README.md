@@ -16,5 +16,5 @@
 * **Bio & Socials:** [guns.lol/mewrix15](https://guns.lol/mewrix15)
 * **GitHub:** [@mewrix15](https://github.com/mewrix15)
 * **YouTube:** [@mewrix15](https://www.youtube.com/@mewrix15)
-* **DEV Community:** [dev.to/mewrix15](https://dev.to/mewrix15)
-* **Medium:** [medium.com/@mewrix15](https://medium.com/@mewrix15)
+* **DEV Community:** [Who is mewrix15? on DEV](https://dev.[STRIPPED 85 bytes])
+* **Medium:** [Who is mewrix15? on Medium](https://medium.com/@[STRIPPED 84 bytes])
